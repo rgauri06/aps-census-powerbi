@@ -1,8 +1,6 @@
 # APS Employee Census 2025: Workforce Group Dashboard
 
-![Dashboard screenshot](<img width="673" height="380" alt="dashboard" src="https://github.com/user-attachments/assets/befeb3f3-1e05-4232-8cd5-852abfa4d5ad" />)
-
-[View the live dashboard](#) <!-- replace # with your link -->
+<img width="100%" alt="dashboard" src="https://github.com/user-attachments/assets/befeb3f3-1e05-4232-8cd5-852abfa4d5ad" />
 
 ## About this project
 
